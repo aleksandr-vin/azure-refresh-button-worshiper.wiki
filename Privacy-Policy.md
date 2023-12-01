@@ -1,0 +1,1 @@
+Azure Refresh Button Worshiper does not collect, store, or transmit any personal information.
