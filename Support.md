@@ -1,1 +1,1 @@
-If you have any questions, [email me](mailto:zulu@aleksandr.vin?subject=Azure%20Refresh%20Button%20Worshiper%20Support) or contact me on [Twitter](http://twitter.com/aleksandrvin).
+If you have any questions, check [discussions](https://github.com/aleksandr-vin/azure-refresh-button-worshiper/discussions), [email me](mailto:zulu@aleksandr.vin?subject=Azure%20Refresh%20Button%20Worshiper%20Support) or contact me on [Twitter](http://twitter.com/aleksandrvin).
