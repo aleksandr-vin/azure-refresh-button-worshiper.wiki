@@ -1,0 +1,1 @@
+No private data is collected. And if it is received, it will be sent to /dev/null on my end.
